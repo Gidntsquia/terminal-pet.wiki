@@ -1,6 +1,6 @@
 # Controls
 
-<p align="center"><img alt="A calico cat being dragged across with the mouse; its tail is mid-sweep behind the body" src="https://raw.githubusercontent.com/Gidntsquia/squid-pet/main/docs/cat-tail-drag.png"></p>
+<p align="center"><img alt="A calico cat being dragged across with the mouse; its tail is mid-sweep behind the body" src="images/cat-tail-drag.png"></p>
 
 ## Keys
 

@@ -1,6 +1,6 @@
 # Visits
 
-<p align="center"><img alt="A calico cat hosting a purple squid; a small toy mouse runs along the floor toward the squid" src="https://raw.githubusercontent.com/Gidntsquia/squid-pet/main/docs/cat-toy-mouse.png"></p>
+<p align="center"><img alt="A calico cat hosting a purple squid; a small toy mouse runs along the floor toward the squid" src="images/cat-toy-mouse.png"></p>
 
 ## How pets find each other
 

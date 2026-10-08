@@ -1,6 +1,6 @@
 # Cat
 
-<p align="center"><img alt="A calico ASCII cat sitting on a rug in a cozy room, eyes closed with hearts floating above it after being petted" src="https://raw.githubusercontent.com/Gidntsquia/squid-pet/main/docs/cat-pet.png"></p>
+<p align="center"><img alt="A calico ASCII cat sitting on a rug in a cozy room, eyes closed with hearts floating above it after being petted" src="images/cat-pet.png"></p>
 
 Run it with `terminal-pet --pet cat`. The cat lives in a cozy room: a rug, a window with a sunbeam, dust motes drifting in it (instead of bubbles), a plant on one side and a curtain on the other.
 

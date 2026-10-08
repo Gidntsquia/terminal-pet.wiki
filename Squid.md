@@ -1,6 +1,6 @@
 # Squid
 
-<p align="center"><img alt="A red-orange ASCII giant squid filling a terminal window, with hearts floating above it after being petted" src="https://raw.githubusercontent.com/Gidntsquia/squid-pet/main/docs/squid-pet.png"></p>
+<p align="center"><img alt="A red-orange ASCII giant squid filling a terminal window, with hearts floating above it after being petted" src="images/squid-pet.png"></p>
 
 The squid is drawn procedurally to fit the window and is redrawn when you resize it. Run it with `squid-pet` or `terminal-pet --pet squid`.
 
