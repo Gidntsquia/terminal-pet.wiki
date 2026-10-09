@@ -5,14 +5,14 @@ The app is a Rust binary built on crossterm, ratatui and rand. `src/app.rs` is t
 ## Build
 
 ```
-cargo build --release     # binaries at target/release/terminal-pet and target/release/squid-pet
+cargo build --release     # binary at target/release/terminal-pet
 ```
 
 ## Release binary (Linux x86_64)
 
 ```
 cargo build --release
-tar czf terminal-pet-x86_64-linux.tar.gz -C target/release terminal-pet squid-pet
+tar czf terminal-pet-x86_64-linux.tar.gz -C target/release terminal-pet
 ```
 
 Pushing a `v*` tag runs `.github/workflows/release.yml`, which builds and attaches the same tarball to a GitHub release.
@@ -34,7 +34,7 @@ cargo test && cargo clippy --all-targets -- -D warnings && cargo fmt --check
 - `src/social.rs` and `src/link.rs`: visits and messages between pets. `link.rs` has the `Msg` line format over Unix sockets.
 - `src/cat.rs`: child module of `app`; cat breeds, poses and timers.
 - `src/cat_art.rs`: cat and room drawing.
-- `src/lib.rs`: `cli()`. The bins are `terminal-pet` (`--pet`) and `squid-pet` (squid only).
+- `src/lib.rs`: `cli()`. The bin is `terminal-pet` (`--pet`, squid by default).
 
 ## Golden test
 

@@ -4,7 +4,7 @@
 
 ## How pets find each other
 
-Several pets on the same computer find each other automatically (no network, no setup; `--solo` turns it off). A cat and a squid can visit each other, each drawn as itself. Link sockets live under `terminal-pet`, so older squid-pet builds won't see new ones.
+Several pets on the same computer find each other automatically (no network, no setup; `--solo` turns it off). A cat and a squid can visit each other, each drawn as itself. Link sockets live under `terminal-pet`.
 
 ## Visits
 

@@ -1,8 +1,8 @@
 # Squid
 
-<p align="center"><img alt="A red-orange ASCII giant squid filling a terminal window, with hearts floating above it after being petted" src="images/squid-pet.png"></p>
+<p align="center"><img alt="A red-orange ASCII giant squid filling a terminal window, with hearts floating above it after being petted" src="images/squid.png"></p>
 
-The squid is drawn procedurally to fit the window and is redrawn when you resize it. Run it with `squid-pet` or `terminal-pet --pet squid`.
+The squid is drawn procedurally to fit the window and is redrawn when you resize it. Run it with `terminal-pet` or `terminal-pet --pet squid`.
 
 ## Keys
 
@@ -28,10 +28,10 @@ Click the squid to boop it, drag across it to stroke it (hearts, a lean toward y
 Comes in eight colors: red, purple, blue, pink, green, gold, ghost and blue-ringed. Pick one with `--color`, or press `c` to fade to the next one while it runs. The default red is based on photos of real giant squid. See the [Breed Gallery](Breed-Gallery) for each one.
 
 ```
-squid-pet --color purple   # red, purple, blue, pink, green, gold, ghost, blue-ringed
-squid-pet --color random   # Picks a color at launch (respects --seed)
-squid-pet --ascii          # Draws without Unicode glyphs
-NO_COLOR=1 squid-pet       # Monochrome
+terminal-pet --color purple   # red, purple, blue, pink, green, gold, ghost, blue-ringed
+terminal-pet --color random   # Picks a color at launch (respects --seed)
+terminal-pet --ascii          # Draws without Unicode glyphs
+NO_COLOR=1 terminal-pet       # Monochrome
 ```
 
 Uses truecolor when the terminal supports it and falls back to 256 colors. `NO_COLOR=1` gives monochrome. Truecolor is used when `COLORTERM` contains `truecolor` or `24bit`. Minimum terminal size is 40x12; smaller windows show a "terminal too small" message.
