@@ -4,6 +4,16 @@
 
 Run it with `terminal-pet --pet dog`. The dog lives in a backyard: a fence along the bottom, grass, a doghouse on one side and a tree on the other, with a sun and a drifting cloud. Leaves and dust drift down instead of bubbles.
 
+The default pose is a tall, front-facing sitting dog (head, chest, two front paws, tail curling out to one side) sized from the pane height like the cat and squid. It stands up in side view to walk, sniff, dig, fetch, spin and roll over, then sits again. `p` rolls it onto its side (legs out sideways), then onto its back (four legs up, belly showing), and back.
+
+## Side by side
+
+Three equal panes (squid, dog, cat) and the dog at full width:
+
+![Squid, dog and cat in three equal panes](images/dog-three-panes.png)
+
+![The dog at full width](images/dog-full-width.png)
+
 ## Keys
 
 `f` tosses a biscuit in an arc (the dog catches it, or picks it off the grass if it lands), `space` throws a ball (the dog fetches it, brings it back, drops it and wags; with a visitor present it also barks), `p` makes it wag hard and roll over with hearts, `c` cycles breeds ("I'm a corgi today!"), `v` visits a neighbor, `q` quits. Presses stack.
