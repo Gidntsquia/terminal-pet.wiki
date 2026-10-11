@@ -4,7 +4,7 @@
 
 ## How pets find each other
 
-Several pets on the same computer find each other automatically (no network, no setup; `--solo` turns it off). A cat and a squid can visit each other, each drawn as itself. Link sockets live under `terminal-pet`.
+Several pets on the same computer find each other automatically (no network, no setup; `--solo` turns it off). A squid, a cat and a dog can all visit each other, each drawn as itself. Link sockets live under `terminal-pet`.
 
 ## Visits
 
@@ -12,11 +12,12 @@ Press `v`, or wait 20-30 minutes, and your pet swims or walks out the side of it
 
 ## Games
 
-Play moves adapt to who is there: chase, paw/tentacle high-five, tag (ink, or a toy mouse thrown by a cat), and a color/breed flash chat.
+Play moves adapt to who is there: chase, paw/tentacle high-five, tag (ink, a toy mouse thrown by a cat, or a bark from a dog), and a color/breed flash chat.
 
 ## Messages
 
 - A fed squid sometimes tosses a fish to a neighbor, and pets send bubble or mote streams across to each other.
 - A squid that plays sends a little ink puff. If it lands on a cat, the cat gets a dark splat on its fur, sneezes ("Pfft!") and shakes it off.
 - A cat that plays (`space`) sends a toy mouse: a small `~o` that skitters across the floor to the squid. The squid jerks away, puffs up and shows a `!`, and the mouse keeps running off-screen. Squids never send the mouse and cats never send ink.
+- A dog that plays (`space`) with a neighbor around barks: a `BRK` message (`Msg::Bark`). A cat that hears it arches and puffs its tail ("Hsss!"); a squid jets off-screen and returns. A dog that gets a toy mouse chases it, and a dog that gets ink shakes it off. Dog guests arrive with `ARRD`; builds that do not know a tag ignore it.
 - Messages are rate limited, so repeated presses don't flood the neighbor.

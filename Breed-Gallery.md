@@ -1,6 +1,6 @@
 # Breed Gallery
 
-Every cat breed and squid color at 120x40, captured with `--seed 3`.
+Every cat and dog breed and squid color at 120x40, captured with `--seed 3`.
 
 ## Cats
 
@@ -51,6 +51,40 @@ Every cat breed and squid color at 120x40, captured with `--seed 3`.
 ### persian
 
 ![persian cat](images/cat-persian.png)
+
+## Dogs
+
+### golden
+
+![golden dog](images/dog-golden.png)
+
+### lab
+
+![lab dog](images/dog-lab.png)
+
+### husky
+
+![husky dog](images/dog-husky.png)
+
+### corgi
+
+![corgi dog](images/dog-corgi.png)
+
+### dalmatian
+
+![dalmatian dog](images/dog-dalmatian.png)
+
+### beagle
+
+![beagle dog](images/dog-beagle.png)
+
+### poodle
+
+![poodle dog](images/dog-poodle.png)
+
+### german-shepherd
+
+![german-shepherd dog](images/dog-german-shepherd.png)
 
 ## Squid colors
 
