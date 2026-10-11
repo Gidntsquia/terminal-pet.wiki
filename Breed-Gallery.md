@@ -86,6 +86,18 @@ Every cat and dog breed and squid color at 120x40, captured with `--seed 3`.
 
 ![german-shepherd dog](images/dog-german-shepherd.png)
 
+### dachshund
+
+![dachshund dog](images/dog-dachshund.png)
+
+### bluey
+
+![bluey dog](images/dog-bluey.png)
+
+### bingo
+
+![bingo dog](images/dog-bingo.png)
+
 ## Squid colors
 
 ### red

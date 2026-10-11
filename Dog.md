@@ -4,7 +4,13 @@
 
 Run it with `terminal-pet --pet dog`. The dog lives in a backyard: a fence along the bottom, grass, a doghouse on one side and a tree on the other, with a sun and a drifting cloud. Leaves and dust drift down instead of bubbles.
 
-The default pose is a tall, front-facing sitting dog (head, chest, two front paws, tail curling out to one side) sized from the pane height like the cat and squid. It stands up in side view to walk, sniff, dig, fetch, spin and roll over, then sits again. `p` rolls it onto its side (legs out sideways), then onto its back (four legs up, belly showing), and back.
+The default pose is a tall, front-facing sitting dog (head, chest, two front paws, tail curling out to one side) sized from the pane height like the cat and squid. It stands up to walk, sniff, dig, fetch and spin, then sits again. Standing, it keeps the seated dog's head at the same size on a short, stocky body, so it is as tall standing as sitting. It faces you when it stands still, sniffs or digs, and turns to a profile (one eye, muzzle pointing the way it goes) when it walks, runs, fetches or spins.
+
+![Seated, standing still with a front face, and walking in profile](images/dog-seated-vs-standing.png)
+
+`p` plays a roll-over of about 4 seconds, drawn pose by pose: it tips over, lies on its side with its legs out, rolls onto its back with four legs up wiggling, belly showing and tongue out, flops onto the other side, and sits back up.
+
+![The roll-over, pose by pose, captured at 120x40](images/dog-roll-flipbook.png)
 
 ## Side by side
 
@@ -31,10 +37,10 @@ Click = boop (head tilt, "Arf?"), drag = scratch (wagging, a lean toward your ha
 
 ## Breeds
 
-Eight breeds: golden, lab (black), husky, corgi (visibly shorter legs), dalmatian, beagle, poodle (white) and german shepherd. Markings use different glyphs so they survive `--ascii` and `NO_COLOR`. See the [Breed Gallery](Breed-Gallery).
+Eleven breeds: golden, lab (black), husky, corgi (visibly shorter legs), dalmatian, beagle, poodle (white), german shepherd, dachshund, bluey and bingo. Markings use different glyphs so they survive `--ascii` and `NO_COLOR`. See the [Breed Gallery](Breed-Gallery).
 
 ```
-terminal-pet --pet dog --breed corgi    # golden, lab, husky, corgi, dalmatian, beagle, poodle, german-shepherd, random
+terminal-pet --pet dog --breed corgi    # golden, lab, husky, corgi, dalmatian, beagle, poodle, german-shepherd, dachshund, bluey, bingo, random
 terminal-pet --pet dog --breed random   # Picks a breed at launch (respects --seed)
 ```
 
@@ -45,6 +51,10 @@ A dog visits cats and squids and they visit it; all three kinds can host each ot
 ![A golden dog hosting a calico cat](images/dog-hosts-cat.png)
 
 ![A golden dog hosting a small red squid](images/dog-hosts-squid.png)
+
+A dog visiting a cat sits in the cat's room:
+
+![A golden dog sitting in a tabby cat's room](images/dog-visits-cat.png)
 
 The dog joins chase, high-five and tag. When you press `space` in a dog with a neighbor, it barks and the neighbor reacts. A cat arches and puffs its tail ("Hsss!"), a squid jets off-screen and comes back:
 
