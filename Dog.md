@@ -8,7 +8,7 @@ The default pose is a tall, front-facing sitting dog (head, chest, two front paw
 
 ![Seated, standing still with a front face, and walking in profile](images/dog-seated-vs-standing.png)
 
-`p` plays a roll-over of about 4 seconds, drawn pose by pose: it tips over, lies on its side with its legs out, rolls onto its back with four legs up wiggling, belly showing and tongue out, flops onto the other side, and sits back up.
+`p` plays a roll-over of about 3.4 seconds, drawn pose by pose the way a real dog rolls: it lies down on its belly, flops onto one side with its legs out, twists onto its back (legs bent and tucked, never straight up; belly showing, tongue out, a little leg wiggle), flops onto the other side, stands up and sits back down.
 
 ![The roll-over, pose by pose, captured at 120x40](images/dog-roll-flipbook.png)
 
@@ -46,11 +46,11 @@ terminal-pet --pet dog --breed random   # Picks a breed at launch (respects --se
 
 ## Visiting
 
-A dog visits cats and squids and they visit it; all three kinds can host each other. In a dog's yard a visiting cat is drawn smaller and stands on the lawn, and a visiting squid floats above it.
+A dog visits cats and squids and they visit it; all three kinds can host each other. In a dog's yard a visiting cat is drawn smaller and stands on the lawn, and a visiting squid floats above the lawn between the doghouse and the dog, about 0.8 of the dog's height with all its tentacles showing.
 
 ![A golden dog hosting a calico cat](images/dog-hosts-cat.png)
 
-![A golden dog hosting a small red squid](images/dog-hosts-squid.png)
+![A golden dog hosting a red squid about 0.8 of its height](images/dog-hosts-squid.png)
 
 A dog visiting a cat sits in the cat's room:
 
