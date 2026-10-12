@@ -4,7 +4,7 @@
 
 Run it with `terminal-pet --pet dog`. The dog lives in a backyard: a fence along the bottom, grass, a doghouse on one side and a tree on the other, with a sun and a drifting cloud. Leaves and dust drift down instead of bubbles.
 
-The default pose is a tall, front-facing sitting dog (head, chest, two front paws, tail curling out to one side) sized from the pane height like the cat and squid. It stands up to walk, sniff, dig, fetch and spin, then sits again. Standing, it keeps the seated dog's head at the same size on a short, stocky body, so it is as tall standing as sitting. It faces you when it stands still, sniffs or digs, and turns to a profile (one eye, muzzle pointing the way it goes) when it walks, runs, fetches or spins.
+The default pose is a tall, front-facing sitting dog (head, chest, two front paws, tail curling out to one side) sized from the pane height like the cat and squid. It stands up to walk, sniff, dig, fetch and spin, then sits again. Standing, it is drawn in the same cute style as the seated dog: the same big round head at the same size, a small round body with a light chest bib and stubby jointed legs, so it is as tall standing as sitting. On the move it is a happy dog: an open grin with its tongue out, its tail held high and wagging, and a little bounce in each stride. It faces you when it stands still, sniffs or digs, and turns to a profile (one eye, muzzle pointing the way it goes) when it walks, runs, fetches or spins.
 
 ![Seated, standing still with a front face, and walking in profile](images/dog-seated-vs-standing.png)
 
