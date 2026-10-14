@@ -11,7 +11,8 @@
 | `space` | play: ink cloud and a dart across the screen | laser dot: crouch, pounce, miss, zoomies; sends a toy mouse to a squid | ball: fetch, bring back, drop, wag; with a neighbor around it barks (`Msg::Bark`) |
 | `c` | fade to the next color | cycle to the next breed | cycle to the next breed |
 | `v` | visit another pet, or call a guest/visitor home | same | same |
-| `q`, `Esc`, Ctrl-C | quit | quit | quit |
+| `i` | info card: age and session counts (`i` or `Esc` closes it) | same | same |
+| `q`, `Esc`, Ctrl-C | quit (`Esc` closes the info card first if it is open) | quit | quit |
 
 Presses stack: pressing keys together or repeatedly layers the reactions and makes them last longer.
 
@@ -20,12 +21,32 @@ Presses stack: pressing keys together or repeatedly layers the reactions and mak
 | Gesture | What you see |
 |---|---|
 | Click | Boop: the pet dips and rebounds. The cat says "Mrrp?", the dog tilts its head and says "Arf?". |
-| Drag across the pet | Stroke: hearts, a lean toward your hand, closed eyes and a blush. The squid's tentacles curl; the cat purrs; the dog wags and leans in. |
+| Drag across the pet | Cuddle (squid), scratch (cat), scritch (dog): hearts, a lean toward your hand, closed eyes and a blush. The squid's tentacles curl; the cat purrs; the dog wags and leans in. |
 | Scroll over the pet | Ruffle: tentacles (or the cat's ears) shake. The cat says "Mrow~"; the dog shakes its whole body ("Brrrr!"). |
 
 The cat's tail swings smoothly from one side of its body to the other, passing behind it, over about 0.4 seconds when the pointer crosses the body while you drag. It swings back when you let go. This also applies to a guest cat drawn in a squid's tank.
 
 Mouse capture is on by default; `--no-mouse` keeps your terminal's own text selection.
+
+## Info card
+
+Press `i` with any pet to open a card over the scene; the pet keeps animating behind it and every key and mouse gesture still works. Press `i` or `Esc` to close it (`Esc` then does not quit).
+
+<p align="center"><img alt="The info card over a golden dog: Dog · golden, Age 8s, Fed 1, Petted 2, Booped 0, Ruffled 0s, Scritched 0s" src="images/info-card-dog.png"></p>
+
+| Row | What it counts |
+|---|---|
+| title | the pet kind and its color or breed (`Squid · red`, `Cat · tabby`, `Dog · golden`) |
+| Age | time since you launched it: `42s`, `3m 12s`, `2h 14m 05s`, `1d 02h 14m 05s` |
+| Fed | every accepted `f` press, stacked presses included |
+| Petted | every accepted `p` press |
+| Booped | every click that makes the pet react; rapid clicks it ignores are not counted |
+| Ruffled | seconds the pet is reacting to the scroll-wheel ruffle |
+| Cuddled / Scratched / Scritched | seconds the pet is reacting to a drag (squid / cat / dog) |
+
+The footer always shows `[i] info` and the age without seconds (`age 0m 07s`, `age 2h 14m`, `age 1d 02h`). The counts are for this session only: nothing is written to disk, and every launch starts at zero. A guest's reactions in your scene do not count toward your pet. The card fits a 60x20 pane and works with `--ascii` (a `+-|` border) and `NO_COLOR=1`.
+
+<p align="center"><img alt="The info card over a tabby cat at 80x24" src="images/info-card-cat.png"></p>
 
 ## Options
 

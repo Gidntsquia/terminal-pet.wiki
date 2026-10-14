@@ -8,9 +8,11 @@ Run it with `terminal-pet --pet cat`. The cat lives in a cozy room: a rug, a win
 
 `f` drops a treat (the cat watches it, bats it, eats it), `space` shines a laser dot (crouch, pounce, miss, then zoomies), `p` purrs, `c` cycles breeds ("I'm a black today!"), `v` visits a neighbor, `q` quits.
 
+`i` opens the [info card](Controls#info-card) (age and session counts).
+
 ## Mouse
 
-Click = boop ("Mrrp?"), drag = stroke (purring, hearts, a lean toward your hand, and the tail swings to the far side of the body when the pointer crosses it), scroll = ruffle ("Mrow~").
+Click = boop ("Mrrp?"), drag = scratch (purring, hearts, a lean toward your hand, and the tail swings to the far side of the body when the pointer crosses it), scroll = ruffle ("Mrow~").
 
 ## What it does
 

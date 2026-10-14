@@ -7,9 +7,9 @@ The dog was added with this checklist, so every step points at the dog code that
 3. **Implement `Pet`.** `impl Pet for DogPet` in `src/dog.rs:715` (`pub static DOG` at line 713; `breeds` 722, `geo` 728, `hints` 756, `foods` 809, `throws` 862). Required methods:
    - identity: `kind`, `name` (the `--pet` word), `breeds` (names in `c` cycle order; the index is the wire value);
    - state: `init`, `geo` (layout, uses `geo_dog` in `src/dog_art.rs:44`), `pick_idle`, `start_idle`, `update` (per-frame timers);
-   - text: `msg_for`, `boop_msg`, `mote_chars`, `stream_char`, `hints` (bottom key line);
+   - text: `msg_for`, `boop_msg`, `mote_chars`, `stream_char`, `hints` (bottom key line), `drag_label` (the info card's drag row, e.g. the dog's "Scritched") and `drag_verb` (the drag word in `--help` and the footer, e.g. "scritch");
    - reactions: `on_press` (f/p/space), `on_ruffle`, `foods` (default is the squid-style drop; the dog overrides it with a biscuit arc);
-   - visits: `arrive_msg`, `throws` (what `space` sends), `on_mouse`, `on_ink`, `on_bark`, `guest_fit`;
+   - visits: `arrive_msg`, `throws` (what `space` sends), `on_mouse`, `on_ink`, `on_bark`, `guest_fit`; optional `stage` (the columns host and guests line up on; the dog uses the lawn between its doghouse and tree) and `visit_scale` (shrink everyone further so they fit that stage);
    - drawing: `offset`, `host_body`, `guest_body`, `draw_scene`, `draw_body`, `draw_fx`, `treat_glyph`.
 4. **Write the art.** `src/<pet>_art.rs`: `draw_yard` (`src/dog_art.rs:79`, scene), `draw_dog` (`src/dog_art.rs:642`, body, used for host and guests, with the owner id for mouse hits), `draw_props`. Breeds must survive `--ascii` (blocks become `#%:.`) and `NO_COLOR` (colors are dropped), so markings need different glyphs, not only different colors.
 5. **Wire `--pet` and `--breed`.** `src/lib.rs`: `--pet` is parsed in `src/lib.rs:86` from `Kind::ALL` and each pet's `name()`; `--breed` goes through `pet::parse_breed` and `pet::breed_list`; an unknown breed lists the choices; the squid keeps rejecting `--breed`. Add the pet and its breeds to `help()` (`breeds_of("dog")`).

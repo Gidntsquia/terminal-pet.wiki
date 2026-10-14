@@ -8,9 +8,11 @@ The squid is drawn procedurally to fit the window and is redrawn when you resize
 
 Press `f` to feed, `p` to pet, `space` to play, `c` to fade to the next color, `v` to send your squid to visit another pet, and `q`, `Esc` or Ctrl-C to quit.
 
+`i` opens the [info card](Controls#info-card) (age and session counts).
+
 ## Mouse
 
-Click the squid to boop it, drag across it to stroke it (hearts, a lean toward your hand, curling tentacles), and scroll over it to ruffle its tentacles. Visiting guests react in their own color. Mouse capture is on by default; use `--no-mouse` to keep your terminal's own text selection.
+Click the squid to boop it, drag across it to cuddle it (hearts, a lean toward your hand, curling tentacles), and scroll over it to ruffle its tentacles. Visiting guests react in their own color. Mouse capture is on by default; use `--no-mouse` to keep your terminal's own text selection.
 
 ## What it does
 
