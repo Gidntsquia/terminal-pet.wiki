@@ -1,6 +1,6 @@
 # Dog
 
-<p align="center"><img alt="A golden retriever ASCII dog sitting in a backyard between a tall doghouse and a tree, with a fence behind it and a big sun" src="images/dog-golden.png"></p>
+<p align="center"><img alt="A golden retriever ASCII dog sitting in a backyard in front of a small doghouse, with a tree, a fence and a sun behind it" src="images/dog-golden.png"></p>
 
 Run it with `terminal-pet --pet dog`. The dog lives in a backyard sized to the dog: a doghouse on the left whose door is taller and wider than the seated dog, a tree on the right whose crown rises above the dog's head with a flowering bush at its foot, a picket fence behind about half the dog's height, a sun (at least 5 rows) and a wide drifting cloud. Every prop is measured from the seated dog (`seat_dims`), so it all shrinks with the pane down to 60x20 and never covers the dog or the footer. Leaves and dust drift down instead of bubbles.
 
@@ -14,7 +14,7 @@ The default pose is a tall, front-facing sitting dog (head, chest, two front paw
 
 ![The roll-over, pose by pose, captured at 120x40](images/dog-roll-flipbook.png)
 
-![Asleep in the doghouse: the dog sits inside the door, eyes closed, with Zzz](images/dog-nap-in-house.png)
+![Asleep in the doghouse: only the dog's head shows low in the door, dimmed, eyes closed, with Zz above the roof; it shrinks as it walks in](images/dog-nap-in-house.png)
 
 ## Side by side
 
