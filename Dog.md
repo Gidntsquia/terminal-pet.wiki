@@ -75,5 +75,7 @@ A dog that gets a toy mouse from a cat chases it, and a dog that gets inked shak
 ## Options
 
 ```
-terminal-pet --pet dog [--breed NAME] [--ascii] [--solo] [--no-mouse] [--seed N]
+terminal-pet --pet dog [--breed NAME] [--ascii] [--solo] [--nap] [--no-mouse] [--seed N]
+
+`--nap` starts the dog already asleep in the doghouse (stays asleep until you feed, pet or click; ignored for other pets).
 ```
