@@ -50,7 +50,7 @@ terminal-pet --pet dog --breed random   # Picks a breed at launch (respects --se
 
 ## Visiting
 
-A dog visits cats and squids and they visit it; all three kinds can host each other. In a dog's yard the whole pane is the lawn: a visiting cat stands on the grass beside the dog, about 3/4 of the dog's height, and may stand in front of the doghouse or tree; a visiting squid floats beside the dog at about the same size with all its tentacles showing.
+A dog visits cats and squids and they visit it; all three kinds can host each other. In a dog's yard the whole pane is the lawn and nobody shrinks while everyone fits side by side: a visiting cat stands on the grass beside the dog, about 3/4 of the dog's height, and may stand in front of the doghouse or tree; a visiting squid floats beside the dog at about the same size with all its tentacles showing.
 
 ![A golden dog hosting a calico cat](images/dog-hosts-cat.png)
 
