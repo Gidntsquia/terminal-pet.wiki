@@ -4,7 +4,7 @@
 
 Run it with `terminal-pet --pet dog`. The dog lives in a backyard sized to the dog: a doghouse on the left whose door is taller and wider than the seated dog, a tree on the right whose crown rises above the dog's head with a flowering bush at its foot, a picket fence behind about half the dog's height, a sun (at least 5 rows) and a wide drifting cloud. The dog is as tall as the cat would be in the same pane (about 70% of the pane height, more in short panes) and is drawn in front of the props; nothing covers the footer, down to 60x20. Leaves and dust drift down instead of bubbles.
 
-The default pose is a tall, front-facing sitting dog (head, chest, two front paws, tail curling out to one side) sized from the pane height like the cat and squid. It stands up to walk, sniff, dig, fetch and spin, then sits again. In every pose it is the same chibi dog as the seated one: the head is the seated head, cell for cell and at the same size, with the same big eyes (dark iris with a white shine), blush and small nose; the body is as bulky as the seated body; every leg is as thick as the seated front leg and ends in the same round paw. Leg length goes with the breed (dachshund and corgi short; german shepherd, dalmatian and poodle long). On the move it is a happy dog: an open grin with its tongue out, its tail held high and wagging, and a little bounce in each stride. It faces you when it stands still, sniffs or digs, and turns to a chibi profile when it walks, runs, fetches or spins: the same round head with one eye, one blush cheek, the seated ear, and a short snout that pokes out one or two columns and ends in the nose. Its eye keeps its white shine in every stride (it doesn't blink mid-run). When it stops it turns its head to you over about half a second, through a three-quarter view, instead of snapping from side to front, and stays on its feet until the head has turned. For a nap it walks in profile to the doghouse and goes in through the door, then sits asleep inside it, framed by the door (Zzz).
+The default pose is a tall, front-facing sitting dog (head, chest, two front paws, tail curling out to one side) sized from the pane height like the cat and squid. It stands up to walk, sniff, dig, fetch and spin, then sits again. In every pose it is the same chibi dog as the seated one: the head is the seated head, cell for cell and at the same size, with the same big eyes (dark iris with a white shine), blush and small nose; the body is as bulky as the seated body; every leg is as thick as the seated front leg and ends in the same round paw. Leg length goes with the breed (dachshund and corgi short; german shepherd, dalmatian and poodle long). On the move it is a happy dog: an open grin with its tongue out, its tail held high and wagging, and a little bounce in each stride. It faces you when it stands still, sniffs or digs, and turns to a chibi profile when it walks, runs, fetches or spins: the same round head with one eye, one blush cheek, the seated ear, and a short snout that pokes out one or two columns and ends in the nose. Its eye keeps its white shine in every stride (it doesn't blink mid-run). When it stops it turns its head to you over about half a second, through a three-quarter view, instead of snapping from side to front, and stays on its feet until the head has turned. For a nap it stays where it sits, at its full size, and dozes there: dimmed, eyes closed, with Zzz above its head.
 
 ![Seated, standing still with a front face, and walking in profile](images/dog-seated-vs-standing.png)
 
@@ -14,7 +14,7 @@ The default pose is a tall, front-facing sitting dog (head, chest, two front paw
 
 ![The roll-over, pose by pose, captured at 120x40](images/dog-roll-flipbook.png)
 
-![Asleep in the doghouse: only the dog's head shows low in the door, dimmed, eyes closed, with Zz above the roof; it shrinks as it walks in](images/dog-nap-in-house.png)
+![Asleep in place: the seated dog, dimmed, eyes closed, with a z above its head, captured at 120x40](images/dog-nap.png)
 
 ## Side by side
 
@@ -34,7 +34,7 @@ Click = boop (head tilt, "Arf?"), drag = scritch (wagging, a lean toward your ha
 
 ## What it does
 
-- It rests and wags, then takes short walks. Now and then it blinks, sniffs the ground, digs a hole (that fills back in), naps inside the doghouse door (eyes closed, Zzz), scratches an ear, spins after its tail, or barks once ("Woof!"). It pants after play.
+- It rests and wags, then takes short walks. Now and then it blinks, sniffs the ground, digs a hole (that fills back in), naps where it sits (eyes closed, Zzz), scratches an ear, spins after its tail, or barks once ("Woof!"). It pants after play.
 - A toy mouse from a cat makes it chase the mouse across the yard.
 - Squid ink leaves a splat on its coat; the dog says "Pfft!" and shakes it off.
 - Pressing `space` while another pet is around sends it a bark.
@@ -77,5 +77,5 @@ A dog that gets a toy mouse from a cat chases it, and a dog that gets inked shak
 ```
 terminal-pet --pet dog [--breed NAME] [--ascii] [--solo] [--nap] [--no-mouse] [--seed N]
 
-`--nap` starts the dog already asleep in the doghouse (stays asleep until you feed, pet or click; ignored for other pets).
+`--nap` starts the dog already asleep (stays asleep until you feed, pet or click; ignored for other pets).
 ```
