@@ -1,6 +1,6 @@
 # Development
 
-The app is a Rust binary built on crossterm, ratatui and rand. `src/app.rs` is the shared state machine (`Kind::Squid|Cat|Dog`; `src/cat.rs` and `src/dog.rs` are child modules with breeds, timers and poses) (idle, feeding, petting, playing, idle behaviors), `src/art.rs` draws the squid and tank onto a canvas, `src/cat_art.rs` draws the cat and room, `src/dog_art.rs` draws the dog and yard, `src/social.rs`/`src/link.rs` handle visits, and `src/lib.rs` (`cli`) sets up the terminal and runs the ~16 fps loop.
+The app is a Rust binary built on crossterm, ratatui and rand. `src/app.rs` is the shared state machine (`Kind::Squid|Cat|Dog|Capybara`; `src/cat.rs`, `src/dog.rs` and `src/capybara.rs` are child modules with breeds, timers and poses) (idle, feeding, petting, playing, idle behaviors), `src/art.rs` draws the squid and tank onto a canvas, `src/cat_art.rs` draws the cat and room, `src/dog_art.rs` draws the dog and yard, `src/capybara_art.rs` draws the capybara and riverbank, `src/social.rs`/`src/link.rs` handle visits, and `src/lib.rs` (`cli`) sets up the terminal and runs the ~16 fps loop.
 
 ## Build
 
@@ -35,12 +35,13 @@ cargo test && cargo clippy --all-targets -- -D warnings && cargo fmt --check
 - `src/cat.rs`: child module of `app`; cat breeds, poses and timers.
 - `src/cat_art.rs`: cat and room drawing.
 - `src/dog.rs`, `src/dog_art.rs`: the dog (breeds, poses, timers) and the yard.
+- `src/capybara.rs`, `src/capybara_art.rs`: the capybara (looks, poses, idles, melon, mud roll) and the riverbank with the hot spring.
 - `src/pet.rs`: the `Pet` trait every non-squid pet implements. To add a pet, follow [Adding a pet](Adding-a-pet).
 - `src/lib.rs`: `cli()`. The bin is `terminal-pet` (`--pet`, squid by default).
 
 ## Golden test
 
-The squid must stay byte-identical (golden test, `solo_seed_matches_old_build`). Never touch the squid's rng stream from cat code; effects that aren't part of the squid's own animation use the separate `vrng`.
+The squid must stay byte-identical (golden test, `solo_seed_matches_old_build`). Never touch the squid's rng stream from cat, dog or capybara code; effects that aren't part of the squid's own animation use the separate `vrng`.
 
 ## Try it headlessly
 

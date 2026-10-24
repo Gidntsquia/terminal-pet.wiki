@@ -1,6 +1,6 @@
 # Breed Gallery
 
-Every cat and dog breed and squid color at 120x40, captured with `--seed 3`.
+Every cat and dog breed and squid color at 120x40, captured with `--seed 3`. Capybaras are shown at 96x22, seated on the riverbank.
 
 ## Cats
 
@@ -97,6 +97,58 @@ Every cat and dog breed and squid color at 120x40, captured with `--seed 3`.
 ### bingo
 
 ![bingo dog](images/dog-bingo.png)
+
+## Capybaras
+
+`terminal-pet --pet capybara --breed NAME`. The coats differ in glyphs as well as color, so they stay apart under `--ascii` and `NO_COLOR=1`.
+
+### brown
+
+![brown capybara](images/capybara-brown.png)
+
+### tan
+
+![tan capybara](images/capybara-tan.png)
+
+### dark
+
+![dark capybara](images/capybara-dark.png)
+
+### grey
+
+![grey capybara](images/capybara-grey.png)
+
+### pup
+
+![pup capybara](images/capybara-pup.png)
+
+### yuzu
+
+![yuzu capybara](images/capybara-yuzu.png)
+
+### snowy
+
+![snowy capybara](images/capybara-snowy.png)
+
+### hat
+
+![hat capybara](images/capybara-hat.png)
+
+### bow
+
+![bow capybara](images/capybara-bow.png)
+
+### scarf
+
+![scarf capybara](images/capybara-scarf.png)
+
+### glasses
+
+![glasses capybara](images/capybara-glasses.png)
+
+### flower crown
+
+![flower crown capybara](images/capybara-flower-crown.png)
 
 ## Squid colors
 
