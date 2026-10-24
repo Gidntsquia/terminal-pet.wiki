@@ -21,7 +21,7 @@ Presses stack: pressing keys together or repeatedly layers the reactions and mak
 | Gesture | What you see |
 |---|---|
 | Click | Boop: the pet dips and rebounds. The cat says "Mrrp?", the dog tilts its head and says "Arf?". |
-| Drag across the pet | Cuddle (squid), scratch (cat), scritch (dog): hearts, a lean toward your hand, closed eyes and a blush. The squid's tentacles curl; the cat purrs; the dog wags and leans in. |
+| Drag across the pet | Cuddle (squid), scratch (cat), scritch (dog): hearts, a lean toward your hand, closed eyes and a blush. The squid's tentacles curl; the cat purrs; the dog wags, leans toward your hand and sticks its tongue out, with no roll-over (that is `p`). |
 | Scroll over the pet | Ruffle: tentacles (or the cat's ears) shake. The cat says "Mrow~"; the dog shakes its whole body ("Brrrr!"). |
 
 The cat's tail swings smoothly from one side of its body to the other, passing behind it, over about 0.4 seconds when the pointer crosses the body while you drag. It swings back when you let go. This also applies to a guest cat drawn in a squid's tank.

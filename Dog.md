@@ -10,7 +10,7 @@ The default pose is a tall, front-facing sitting dog (head, chest, two front paw
 
 ![Stopping after a fetch: the head turns from side view through three-quarter to the front](images/dog-turns-to-face.png)
 
-`p` plays a roll-over of about 2.5 seconds, drawn pose by pose the way a real dog rolls: it lies down on its belly, flops onto one side with its legs out, twists onto its back (legs bent and tucked, never straight up; belly showing, head tipped back so the face is upside down, tongue out), flops onto the other side, stands up and sits back down. The whole roll is in chibi side view: one eye with its shine, the blush, the seated ear and the short snout, upside down on its back. Its eyes stay open through the roll, and the lying dog is the seated dog laid down: the same head, about as long nose to rump as the seated dog is tall. As it sits it turns its face to you.
+Only `p` plays a roll-over (a mouse drag never does: it is a seated scritch) of about 2.5 seconds, drawn pose by pose the way a real dog rolls: it lies down on its belly, flops onto one side with its legs out, twists onto its back (legs bent and tucked, never straight up; belly showing, head tipped back so the face is upside down, tongue out), flops onto the other side, stands up and sits back down. The whole roll is in chibi side view: one eye with its shine, the blush, the seated ear and the short snout, upside down on its back. Its eyes stay open through the roll, and the lying dog is the seated dog laid down: the same head, about as long nose to rump as the seated dog is tall. As it sits it turns its face to you.
 
 ![The roll-over, pose by pose, captured at 120x40](images/dog-roll-flipbook.png)
 
@@ -26,11 +26,11 @@ Three equal panes (squid, dog, cat) and the dog at full width:
 
 ## Keys
 
-`f` tosses a biscuit in an arc (the dog catches it, or picks it off the grass if it lands), `space` throws a ball (the dog fetches it, brings it back, drops it and wags; with a visitor present it also barks), `p` makes it wag hard and roll over with hearts, `c` cycles breeds ("I'm a corgi today!"), `v` visits a neighbor, `i` opens the [info card](Controls#info-card), `q` quits. Presses stack.
+`f` tosses a biscuit in an arc (the dog catches it, or picks it off the grass if it lands), `space` throws a ball (the dog fetches it, brings it back, drops it and wags; with a visitor present it also barks), `p` makes it wag hard and roll over once with hearts (extra presses add wag, not rolls), `c` cycles breeds ("I'm a corgi today!"), `v` visits a neighbor, `i` opens the [info card](Controls#info-card), `q` quits. Presses stack.
 
 ## Mouse
 
-Click = boop (head tilt, "Arf?"), drag = scritch (wagging, a lean toward your hand, hearts), scroll = ruffle (a whole-body shake-off, "Brrrr!"). `--no-mouse` turns all three off.
+Click = boop (head tilt, "Arf?"), drag = scritch (wagging, a lean toward your hand, tongue out, hearts, no roll), scroll = ruffle (a whole-body shake-off, "Brrrr!"). `--no-mouse` turns all three off.
 
 ## What it does
 
