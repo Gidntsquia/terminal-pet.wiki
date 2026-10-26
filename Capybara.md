@@ -1,30 +1,50 @@
 # Capybara
 
-<p align="center"><img alt="A brown ASCII capybara sitting on a grassy riverbank beside a steaming hot spring, with reeds, a ring of rounded stones and three floating yuzu" src="images/capybara-brown.png"></p>
+<p align="center"><img alt="A brown capybara drawn in sextant blocks, sitting side-on on a grassy riverbank beside a wide hot spring with reeds, a ring of rounded stones and floating yuzu" src="images/capybara-brown.png"></p>
 
-Run it with `terminal-pet --pet capybara` (or `--pet capy`). The capybara lives on a riverbank with a hot spring: a grass bank along the bottom, a calm pool on the left with flat blue water, a few slow `~` ripples and one bright glint, a ring of rounded grey stones with a flat rock on the bank side, thin steam wisps rising and fading over it, two reeds and three yuzu bobbing on the water, and a patch of mud beside the pool. Its feet stand on the same row as the cat's paws and the dog's feet (3 + 68% of the rows), so cat, dog and capybara panes sit level.
+Run it with `terminal-pet --pet capybara` (or `--pet capy`). The capybara lives on a riverbank with a hot spring: a grass bank along the bottom, a wide pool on the left that runs on past the left edge of the pane, with flat blue water, slow `~` ripples and one bright glint, a ring of rounded grey stones with a flat rock on the bank side, steam wisps over the water, two reeds and three yuzu bobbing on it, and a patch of mud on the bank. Its feet stand on the same row as the cat's paws and the dog's feet (3 + 68% of the rows), so cat, dog and capybara panes sit level.
 
-It is drawn side-on from a hand-made pixel template (two template rows per terminal row, so its outline curves with half blocks): a long boxy head with a blunt upright snout, one dark eye high on the head with a light glint behind it, a small dark ear at the back corner, a dark nostril at the top of the snout and a lighter chin strip; a deep barrel body with the rump a little higher than the shoulder, a lighter round haunch, two thick front legs with dark feet and a hind foot pad tucked under. The darker back fur shades into the lighter belly through one or two dithered rows. While it sits it blinks every few seconds, its back rises and falls as it breathes, and its ear flicks now and then. Seated, it is at least as tall as the cat (about 70-81% of the pane height) and is drawn in front of the props. It fits at 96x22 and 86x22 with the pool, reeds, footer and one-row hints, and scales down to 60x20 and up to 120x40.
+## How it is drawn
 
-![Seated, grazing, soaking, napping, a bird on its rump, a melon, a chin scratch, the mud roll and sitting muddy, at 96x22](images/capybara-poses.png)
+The body is traced from photos (credits below) into pixel templates by `scripts/trace_capy.py`: one each for sitting, standing, lying, soaking and lying on its back. Each terminal cell holds 2x3 template pixels drawn with sextant glyphs (U+1FB00-U+1FB3B plus `▌▐█`), so the outline curves at three times the resolution of plain characters. Its shape: a long, blunt, box-shaped head with the nose at the lowest front point and the muzzle curving down to it; the eye high and well back on the head; small rounded ears upright on top of the skull; a deep barrel body with the rump higher than the shoulder, and short thick legs.
+
+The shading is worked out from the shape, not copied from the photo. The coat is one colour all over and the light comes from the upper front, so each template pixel gets a tone from how much it faces that light, the way a round barrel would: the back and the top of the head catch it (highlight), the flank turns away (shadow), and the belly and chin sit in the reflected light from the ground. Five tones per look (back, flank, belly, highlight, shadow) are dithered into each other, so the same shape can be relit or turned without redrawing it. The eye, ear and nostril are always dark.
+
+Fonts without sextants: `TERM_PET_BLOCKS=half` draws it with half blocks instead. `--ascii` uses `#` and `%`, and `NO_COLOR=1` keeps the outline whole.
+
+Sitting, it takes up 70-81% of the pane height, is never shorter than the cat, and is never clipped from 60x20 up to 120x40. While it sits it blinks every 4-8 seconds and its back rises and falls as it breathes.
+
+![Walking, grazing, lying down, napping, soaking, stretching, a melon, the mud roll on its back, muddy after the roll, head turned to you, a chin scratch and a bird on its back, at 96x22](images/capybara-poses.png)
 
 ## What it does
 
-It sits and blinks, and every so often does one of these (each one shows up within the first three minutes):
+It sits most of the time, and every 10-25 seconds does one of these:
 
-- **Graze**: it stands, puts its head down to the grass, its jaw moves and grass bits fly, and it takes a few slow steps ("*munch munch*").
-- **Soak**: it walks to the hot spring and sits in it with only its head and back above the water, eyes closed, a yuzu bobbing by its nose and more steam rising, then climbs out dripping and walks back ("Hot spring time...").
-- **Nap**: it dozes where it sits, eyes shut and fur a little dimmed, with z's drifting up past its nose ("*flop* Zzz..."). Any key or a drag wakes it ("Mrr? *stretch*").
-- **Bird on its rump**: a small bird (`<°)` in flight) flies in, sits on the top of its rump, hops once and flies off ("Tweet!").
-- It also yawns ("*yaaawn*") and looks left and right.
+- **Walk**: it stands up (2-3 frames), walks along the bank with a four-step leg cycle, turns round by facing the other way at the pool's edge and at the right margin, and sits back down (4-8 s, "*waddle waddle*").
+- **Graze**: it stands with its head down in the grass, a green sprig at its mouth (4 s, "*munch munch*").
+- **Lie down**: it lowers itself flat onto the grass and rests (8 s, "*flop*").
+- **Nap**: it lies flat with its eye closed and z's drift up beside it (8 s, "*flop* Zzz..."). Any key or a drag wakes it ("Mrr? *stretch*").
+- **Soak**: it walks to the hot spring and wades in, tilting forward as the bank slopes. It floats half under the water line with a yuzu by its nose for 10 s, then climbs out dripping, shivers and walks back ("Hot spring time...").
+- **Bird**: a small bird flies in, perches on its back, hops once and flies off ("Tweet!").
+- Short ones (1-2 s): it **turns its head** toward you, **shakes its ears**, **stretches** (stands with its front legs forward and yawns, "*streeetch*"), **yawns** ("*yaaawn*") or **shivers** ("*brrr*").
+
+Every change between sitting, standing and lying takes 2-3 in-between frames.
 
 While it has guests it stays up and out of the water: it does not nap or soak, and a nap or soak in progress ends when a guest arrives.
+
+To watch one now, start it with `CAPY_IDLE` set to `walk`, `graze`, `lie`, `nap`, `soak`, `bird`, `stretch`, `shiver`, `turn`, `shake` or `yawn`. It then does that idle a second after each time it sits down:
+
+```
+CAPY_IDLE=walk terminal-pet --pet capybara --solo
+```
 
 ## Keys
 
 - `f`: a watermelon slice (`\▓.▓/`) arcs in from the side it faces and it chews it: jaw moving, crumbs falling, "Mmm... melon!".
-- `p`: a chin scratch. It lifts its head, closes its eyes fully, smiles and hearts float up ("Chin scritch ♥"). More presses make it last longer.
-- `space`: it waddles to the mud beside the pool, rolls in it (down low, onto its back, back up) and then sits with mud flecks on its lower body for a few seconds ("Mud roll!", then "Muddy and happy."). With neighbors around it also sends them a mud splash (see [Visits](Visits#mud-splash)).
+- `p`: a chin scratch. It lifts its chin, closes its eyes and blushes, and hearts float up ("Chin scritch ♥"). More presses make it last longer.
+- `space`: the mud roll. It stands, rolls onto its back with its legs in the air, rolls back onto its feet and sits with mud specks (`▒`) on its coat for a few seconds ("Mud roll!", then "Muddy and happy."). With neighbors around it also sends them a mud splash (see [Visits](Visits#mud-splash)).
+
+The melon and the chin scratch happen where it is: sitting, standing or lying, it eats or gets scratched without getting up or sitting down first.
 - `c` cycles its look ("I'm a yuzu today!"), `v` visits a neighbor, `i` opens the [info card](Controls#info-card), `q` quits.
 
 The bottom line reads `[f] melon  [p] pet  [space] roll  [c] breed  [drag] scratch  [i] info  [q] quit`; with neighbors around, `[v] visit` takes the place of `[drag] scratch`.
@@ -35,7 +55,7 @@ Click = boop (its nose wiggles, "Mrrp?"). Drag = scratch: eyes closed, a blissed
 
 ## Looks
 
-Twelve looks, in `c` order: brown, tan, dark, grey, pup (smaller), yuzu (a yuzu on its head), snowy (pale and sleepy-eyed), hat, bow, scarf, glasses and flower crown. Coats use different fill and fleck glyphs, so they stay distinct under `--ascii` and `NO_COLOR=1`. See the [Breed Gallery](Breed-Gallery#capybaras).
+Twelve looks (each one a set of five tones over the same body), in `c` order: brown, tan, dark, grey, pup (smaller), yuzu (a yuzu on its head), snowy (pale and sleepy-eyed), hat, bow, scarf, glasses and flower crown. Coats use different fill and fleck glyphs, so they stay distinct under `--ascii` and `NO_COLOR=1`. See the [Breed Gallery](Breed-Gallery#capybaras).
 
 ```
 terminal-pet --pet capybara --breed snowy          # brown, tan, dark, grey, pup, yuzu, snowy, hat, bow, scarf, glasses, flower crown, random
@@ -44,7 +64,7 @@ terminal-pet --pet capy --breed "flower crown"
 
 ## Visiting
 
-The capybara visits squids, cats and dogs, and they visit it. On its bank the guests line up on the grass right of the pool, beside the capybara; everyone shrinks only as much as needed to fit side by side.
+The capybara visits squids, cats and dogs, and they visit it. On its bank the guests line up on the grass to the right of the pool, beside the capybara; everyone shrinks only as much as needed to fit side by side.
 
 ![Three panes at the same ground line: the capybara, the dog and the cat, at 88x30 each](images/capybara-three-panes.png)
 
@@ -64,3 +84,13 @@ A capybara guest in someone else's scene reacts the same way, locally. Dragging 
 ```
 terminal-pet --pet capybara [--breed NAME] [--ascii] [--solo] [--no-mouse] [--seed N]
 ```
+
+## Photo credits
+
+The templates are traced from these photos (all allow derivatives):
+
+- Sitting: [Capybara Sitting Sideways](https://commons.wikimedia.org/wiki/File:Capybara_Sitting_Sideways_(18114724916).jpg), Eric Kilby, CC BY-SA 2.0
+- Standing: [Capybara and Pink Ipê trees, Encontro das Águas State Park](https://commons.wikimedia.org/wiki/File:028_Capybara_and_Pink_Ip%C3%AA_trees_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg), Giles Laurent, CC BY-SA 4.0
+- Lying: [Capybara Resting](https://commons.wikimedia.org/wiki/File:Capybara_Resting_(21995770022).jpg), Eric Kilby, CC BY-SA 2.0
+- Soaking: [Capybara swimming in Encontro das Águas State Park](https://commons.wikimedia.org/wiki/File:055_Capybara_swimming_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg), Giles Laurent, CC BY-SA 4.0
+- On its back: the standing torso turned belly up and relit (no on-back photo allows derivatives).
