@@ -90,7 +90,8 @@ terminal-pet --pet capybara [--breed NAME] [--ascii] [--solo] [--no-mouse] [--se
 The templates are traced from these photos (all allow derivatives):
 
 - Sitting: [Capybara Sitting Sideways](https://commons.wikimedia.org/wiki/File:Capybara_Sitting_Sideways_(18114724916).jpg), Eric Kilby, CC BY-SA 2.0
-- Standing: [Capybara and Pink Ipê trees, Encontro das Águas State Park](https://commons.wikimedia.org/wiki/File:028_Capybara_and_Pink_Ip%C3%AA_trees_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg), Giles Laurent, CC BY-SA 4.0
+- Standing and walking: drawn after Eadweard Muybridge, *Animal Locomotion* Plate 746, [Capybara Walking](https://commons.wikimedia.org/wiki/File:Animal_Locomotion_Pl.746_-_Capybara_Walking.webm) (1887, public domain), by `scripts/capy_walk.py`: a body about twice as long as it is deep, a long nearly level back, and an 8-frame lateral-sequence walk (near hind, near fore, far hind, far fore).
+- Standing (earlier rounds, still used by the in-between poses): [Capybara and Pink Ipê trees, Encontro das Águas State Park](https://commons.wikimedia.org/wiki/File:028_Capybara_and_Pink_Ip%C3%AA_trees_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg), Giles Laurent, CC BY-SA 4.0
 - Lying: [Capybara Resting](https://commons.wikimedia.org/wiki/File:Capybara_Resting_(21995770022).jpg), Eric Kilby, CC BY-SA 2.0
 - Soaking: [Capybara swimming in Encontro das Águas State Park](https://commons.wikimedia.org/wiki/File:055_Capybara_swimming_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg), Giles Laurent, CC BY-SA 4.0
 - On its back: the standing torso turned belly up and relit (no on-back photo allows derivatives).
