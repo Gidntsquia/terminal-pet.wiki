@@ -93,5 +93,9 @@ The templates are traced from these photos (all allow derivatives):
 - Standing and walking: drawn after Eadweard Muybridge, *Animal Locomotion* Plate 746, [Capybara Walking](https://commons.wikimedia.org/wiki/File:Animal_Locomotion_Pl.746_-_Capybara_Walking.webm) (1887, public domain), by `scripts/capy_walk.py`: a body about twice as long as it is deep, a long nearly level back, and an 8-frame lateral-sequence walk (near hind, near fore, far hind, far fore).
 - Standing (earlier rounds, still used by the in-between poses): [Capybara and Pink Ipê trees, Encontro das Águas State Park](https://commons.wikimedia.org/wiki/File:028_Capybara_and_Pink_Ip%C3%AA_trees_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg), Giles Laurent, CC BY-SA 4.0
 - Lying: [Capybara Resting](https://commons.wikimedia.org/wiki/File:Capybara_Resting_(21995770022).jpg), Eric Kilby, CC BY-SA 2.0
-- Soaking: [Capybara swimming in Encontro das Águas State Park](https://commons.wikimedia.org/wiki/File:055_Capybara_swimming_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg), Giles Laurent, CC BY-SA 4.0
+- Soaking and standing (round 9 reference): [Capybara swimming in Encontro das Águas State Park](https://commons.wikimedia.org/wiki/File:055_Capybara_swimming_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg), Giles Laurent, CC BY-SA 4.0
 - On its back: the standing torso turned belly up and relit (no on-back photo allows derivatives).
+
+## Round 9 notes
+
+Standing, lying and soaking were reworked against the anatomy checklist (brick head, no neck, one arch over the hips, short legs, reddish coat) with a scripted judge (`scripts/capy_judge.sh`, a fresh headless Opus per round, 12 rounds per pose). Reference photos: Giles Laurent (028, 055, 073), CC BY-SA 4.0; Eric Kilby (Capybara Resting), CC BY-SA 2.0; walk timing from the CC0 Berlin zoo clip on Wikimedia Commons. Outcome: standing STUCK at r22 (best, 4 of 6 items met), lying STUCK at r11, soaking STUCK at r12; see `plans/JUDGE_LOG.md`.
