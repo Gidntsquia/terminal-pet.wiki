@@ -8,7 +8,7 @@ Run it with `terminal-pet --pet capybara` (or `--pet capy`). The capybara lives 
 
 Every frame, sitting included, comes from one capybara defined once as parts in `scripts/capy_parts.py`: a barrel body that bends and rolls, a big box-shaped head about a quarter of the body's length with a tall blunt muzzle, a small dark eye high and back on the head (a straight slit when shut), a nostril notch and a small rounded ear, and four legs with blunt dark feet. Proportions come from photo 028 (credits below) and the walk from Muybridge's Plate 746. A pose is a set of joint angles; the script renders each pose at the pet's size and `splice` writes the frames into `src/capybara_frames.rs`. Each terminal cell holds 2x3 pixels drawn with sextant glyphs (U+1FB00-U+1FB3B plus `▌▐█`), so the outline curves at three times the resolution of plain characters.
 
-One band map shades all of it: a reddish-brown coat, darker along the back, the muzzle in the head's colour, legs in the body colour at the top that turn near-black toward the feet, and a paler belly when it rolls onto its back. Wet, the coat is a darker, duller brown. The light and dark looks use the same bands with their own colours. When it rolls in the mud the head turns over with the body, so the eye, ear and nostril stay where they belong on the rolled head.
+One band map shades all of it: a golden-tan coat (reddish-brown until the round-13 loop's round 12), darker along the back, the muzzle in the head's colour, legs in the body colour at the top that turn near-black toward the feet, and a paler belly when it rolls onto its back. Wet, the coat is a darker, duller brown. The light and dark looks use the same bands with their own colours. When it rolls in the mud the head turns over with the body, so the eye, ear and nostril stay where they belong on the rolled head.
 
 Fonts without sextants: `TERM_PET_BLOCKS=half` draws it with half blocks instead. `--ascii` uses `#` and `%`, and `NO_COLOR=1` keeps the outline whole.
 
@@ -114,7 +114,7 @@ Round 13 replaced the round-12 panel with a loop that scores every change and ke
 - `--judge-round` judges the three; the lowest score is kept and `main` moved to it only if it is below the kept best's, all three judges named the animal and its posture failures are no more. Otherwise `main` stays. The next target is the animation most judges rank worst among those with a confirmed major.
 - `plans/r13/results.tsv` has one row per candidate, `faults.tsv` the confirmed majors by how many judges named them, `state.json` the kept best and the 8-hour clock. `--status` and `--history [animation]` print them.
 
-The run of 2026-12-11 (seven rounds, 21 judged candidates, no PASS; baseline 15 confirmed majors):
+The run of 2026-12-11 and the night after (twelve rounds, 36 judged candidates, PASS in round 12 at 1:38 AM ET on 2026-12-12; baseline 15 confirmed majors):
 
 | round | target | scores | kept |
 | --- | --- | --- | --- |
@@ -123,5 +123,10 @@ The run of 2026-12-11 (seven rounds, 21 judged candidates, no PASS; baseline 15 
 | 5 | seated | 14, 19, 11 | candidate 3, 11: the seated head a little nose-up, the forelegs slimmer, closer and in the coat's colour |
 | 6 | roll | 21, 20, 15 | none: legs hanging across the belly read as dark smudges |
 | 7 | roll | 15, 17, 21 | none: legs reaching out below the body read as an upright crouch |
+| 8 | roll | 11, 17, 19 | none |
+| 9 | roll | 8, 12, 15 | candidate 1, 8: the rolling head turns over gradually; the seated forelegs slim and set back under the chest |
+| 10 | seated | 16, 5, 14 | candidate 2, 5: a longer, thinner seated foreleg at the chest's front edge, the hind foot just behind it |
+| 11 | roll | 9, 24, 11 | none: the grazing head sunk into the grass read as a head with no neck; a pale grey-tan coat read too pale |
+| 12 | roll | 0, 12, 7 | candidate 1, 0 (PASS): the coat a golden tan (`BROWN` 8A5E44, `LIGHT` CA9672), nothing else changed |
 
-The run stopped after round 7, 6 hours into its 8, when the daily usage guard refused further launches. A set's total moves by about 5 confirmed majors on animations nobody changed, so a change has to remove about 4 majors to show. `scripts/capy_r13_report.py` writes the five tables of `plans/r13/REPORT.md`.
+The first day stopped after round 7, 6 hours into its 8, when the daily usage guard refused further launches; the owner then let it run until 8 AM ET and it passed in round 12: all three judges named the animal blind and no major fault was confirmed in any of the ten animations. A set's total moves by about 5 confirmed majors on animations nobody changed (round 10's three near-identical sets scored 16, 5 and 14), so the passing 0 is one draw of three judges, not a proof that every set of judges would pass it. The passing strips are `plans/stills/capy-r13-<animation>-strip.png`. `scripts/capy_r13_report.py` writes the five tables of `plans/r13/REPORT.md`.
