@@ -12,7 +12,7 @@ One band map shades all of it: a golden-tan coat (reddish-brown until the round-
 
 Fonts without sextants: `TERM_PET_BLOCKS=half` draws it with half blocks instead. `--ascii` uses `#` and `%`, and `NO_COLOR=1` keeps the outline whole.
 
-Sitting, it takes up 70-81% of the pane height, is never shorter than the cat, and is never clipped from 60x20 up to 120x40. While it sits it blinks every 4-8 seconds and its back rises and falls as it breathes.
+Sitting, it takes up 70-81% of the pane height, is never shorter than the cat, and is never clipped from 60x20 up to 120x40. It blinks every 4-8 seconds. In every pose (sitting, standing, grazing, lying, soaking) its back rises and falls as it breathes, twice every 3.2 seconds, and while it is awake an ear flicks every 3-7 seconds. Every look, whatever its fur pattern, keeps an open eye while awake; the dark look's eye has one light glint beside it.
 
 ![Walking, grazing, lying down, napping, soaking, stretching, a melon, the mud roll on its back, muddy after the roll, head turned to you, a chin scratch and a bird on its back, at 96x22](images/capybara-poses.png)
 
@@ -20,7 +20,7 @@ Sitting, it takes up 70-81% of the pane height, is never shorter than the cat, a
 
 It sits most of the time, and every 10-25 seconds does one of these:
 
-- **Walk**: it stands up (2-3 frames), walks along the bank with a four-step leg cycle, turns round by facing the other way at the pool's edge and at the right margin, and sits back down (4-8 s, "*waddle waddle*").
+- **Walk**: it stands up, walks along the bank with 16 leg frames to a stride, and sits back down. The body moves forward only when the leg frame changes, by one sixteenth of the stride, so a planted forefoot stays on its column; the legs change about 4.5 times a second and the pace eases in and out over 0.3 s. At the pool's edge and at the right margin it stops, stands for 0.2 s, then faces the other way (4-8 s, "*waddle waddle*").
 - **Graze**: it stands with its head down in the grass, a green sprig at its mouth (4 s, "*munch munch*").
 - **Lie down**: it lowers itself flat onto the grass and rests (8 s, "*flop*").
 - **Nap**: it lies flat with its eye closed and z's drift up beside it (8 s, "*flop* Zzz..."). Any key or a drag wakes it ("Mrr? *stretch*").
@@ -28,7 +28,7 @@ It sits most of the time, and every 10-25 seconds does one of these:
 - **Bird**: a small bird flies in, perches on its back, hops once and flies off ("Tweet!").
 - Short ones (1-2 s): it **turns its head** toward you, **shakes its ears**, **stretches** (stands with its front legs forward and yawns, "*streeetch*"), **yawns** ("*yaaawn*") or **shivers** ("*brrr*").
 
-Every change between sitting, standing and lying takes 2-3 in-between frames.
+Every change between sitting, standing and lying takes 0.8 s through 7 in-between frames, eased at both ends. The head going down to graze and back up, the stretch, and the swap to the swimming body when it wades in each pass through in-between frames too. Record any of them at real timing with `plans/r8/venv/bin/python -I scripts/capy_record.py [walk|getup|liedown|situp|lie|nap|graze|stretch|soak|roll]` (a sheet of frames every 62 ms in `plans/stills/capy-motion-<animation>.png`), or watch one with `scripts/capy_demo.sh <animation>`.
 
 While it has guests it stays up and out of the water: it does not nap or soak, and a nap or soak in progress ends when a guest arrives.
 
@@ -42,7 +42,7 @@ CAPY_IDLE=walk terminal-pet --pet capybara --solo
 
 - `f`: a watermelon slice (`\▓.▓/`) arcs in from the side it faces and it chews it: jaw moving, crumbs falling, "Mmm... melon!".
 - `p`: a chin scratch. It lifts its chin, closes its eyes and blushes, and hearts float up ("Chin scritch ♥"). More presses make it last longer.
-- `space`: the mud roll. It stands, rolls onto its back with its legs in the air, rolls back onto its feet and sits with mud specks (`▒`) on its coat for a few seconds ("Mud roll!", then "Muddy and happy."). With neighbors around it also sends them a mud splash (see [Visits](Visits#mud-splash)).
+- `space`: the mud roll. It stands, lies down, tips onto its side and onto its back with its legs in the air, twitches, and rolls back onto its feet: seven poses held 0.45, 0.3, 0.25, 0.7, 0.3, 0.3 and 0.45 s, with one in-between frame at each jump. Then it gets up and sits with mud specks (`▒`) on its coat for a few seconds ("Mud roll!", then "Muddy and happy."). With neighbors around it also sends them a mud splash (see [Visits](Visits#mud-splash)).
 
 The melon and the chin scratch happen where it is: sitting, standing or lying, it eats or gets scratched without getting up or sitting down first.
 - `c` cycles its look ("I'm a yuzu today!"), `v` visits a neighbor, `i` opens the [info card](Controls#info-card), `q` quits.
