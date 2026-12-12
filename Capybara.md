@@ -113,3 +113,15 @@ Round 13 replaced the round-12 panel with a loop that scores every change and ke
 - Each round builds three candidates from the kept best, each handed over with `--cand K "<fault>" "<change>"`: it refuses a parameter within 5% of a value an earlier discarded row tried, runs `capy_parts.py measure` (which also prints posture lines: spine length against standing, the hip's move between frames of sitting up and getting up), commits on branch `r13/r<N>-c<K>` and captures the frames.
 - `--judge-round` judges the three; the lowest score is kept and `main` moved to it only if it is below the kept best's, all three judges named the animal and its posture failures are no more. Otherwise `main` stays. The next target is the animation most judges rank worst among those with a confirmed major.
 - `plans/r13/results.tsv` has one row per candidate, `faults.tsv` the confirmed majors by how many judges named them, `state.json` the kept best and the 8-hour clock. `--status` and `--history [animation]` print them.
+
+The run of 2026-12-11 (seven rounds, 21 judged candidates, no PASS; baseline 15 confirmed majors):
+
+| round | target | scores | kept |
+| --- | --- | --- | --- |
+| 1 | roll | 13, 12, 19 | candidate 2, 12: the tipping frames' far legs folded low behind the body |
+| 2-4 | seated | 13-21 | none |
+| 5 | seated | 14, 19, 11 | candidate 3, 11: the seated head a little nose-up, the forelegs slimmer, closer and in the coat's colour |
+| 6 | roll | 21, 20, 15 | none: legs hanging across the belly read as dark smudges |
+| 7 | roll | 15, 17, 21 | none: legs reaching out below the body read as an upright crouch |
+
+The run stopped after round 7, 6 hours into its 8, when the daily usage guard refused further launches. A set's total moves by about 5 confirmed majors on animations nobody changed, so a change has to remove about 4 majors to show. `scripts/capy_r13_report.py` writes the five tables of `plans/r13/REPORT.md`.
