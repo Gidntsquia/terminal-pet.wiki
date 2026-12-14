@@ -110,7 +110,7 @@ Round 13 replaced the round-12 panel with a loop that scores every change and ke
 
 - `--calibrate` runs the whole pipeline on the two sets the owner rejected (round 11, round 9); every judge must fail both before round 1 and after any prompt change. Both prompts are then frozen and their hashes logged on every line of `plans/r13/JUDGE_LOG.md`.
 - `--baseline` scores the kept best.
-- Each round builds three candidates from the kept best, each handed over with `--cand K "<fault>" "<change>"`: it refuses a parameter within 5% of a value an earlier discarded row tried, runs `capy_parts.py measure` (which also prints posture lines: spine length against standing, the hip's move between frames of sitting up and getting up), commits on branch `r13/r<N>-c<K>` and captures the frames.
+- Each round builds three candidates from the kept best, each handed over with `--cand K "<fault>" "<change>"`: it refuses a parameter within 5% of a value an earlier discarded row tried, commits on branch `r13/r<N>-c<K>` and captures the frames.
 - `--judge-round` judges the three; the lowest score is kept and `main` moved to it only if it is below the kept best's, all three judges named the animal and its posture failures are no more. Otherwise `main` stays. The next target is the animation most judges rank worst among those with a confirmed major.
 - `plans/r13/results.tsv` has one row per candidate, `faults.tsv` the confirmed majors by how many judges named them, `state.json` the kept best and the 8-hour clock. `--status` and `--history [animation]` print them.
 
